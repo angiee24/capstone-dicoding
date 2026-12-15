@@ -7,7 +7,7 @@ Sistem AI untuk UMKM **Kedai Kopi Starbud** (Samarinda, Kalimantan Timur) yang t
 
 > **Google Colab Notebooks:**
 > - Chatbot, Intent, Sentiment & RAG: [Colab Chatbot Starbud](https://colab.research.google.com/drive/1CczcE4s3q78Td5ACDCa6jSDeZRcUXhc1#scrollTo=jZL-uY51CrFe) (file lokal: [Chatbot_Starbud (4).ipynb](Chatbot_Starbud%20(4).ipynb))
-> - AI Generate Ide Konten: [Colab Generate Ide Konten](https://colab.research.google.com/drive/1z2aAYrFvZEPln98IKlA8pk5DT01o3M5d#scrollTo=WqlvsL3RSnGT)
+> - AI Generate Ide Konten: [Colab Generate Ide Konten](https://colab.research.google.com/drive/1FoPSmVF2oU3FZpqMsq_FStqGgwLWzNp0?usp=sharing)
 
 ---
 
